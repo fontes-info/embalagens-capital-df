@@ -2,11 +2,11 @@
   <!-- Emblema Capital Embalagens: círculo amarelo, swoosh verde e Catedral de Brasília -->
   <circle cx="32" cy="30" r="17" fill="#f8c822"/>
   <path d="M13 15 A 25 25 0 1 0 51 13" fill="none" stroke="#1a8a3d" stroke-width="6" stroke-linecap="round"/>
-  <g fill="none" stroke="#1c1c1c" stroke-width="3" stroke-linecap="round">
-    <path d="M32 11 L32 41"/>
-    <path d="M25 12 Q31 27 27 41"/>
-    <path d="M39 12 Q33 27 37 41"/>
-    <path d="M19 16 Q29 29 21 41"/>
-    <path d="M45 16 Q35 29 43 41"/>
+  <g fill="none" stroke="#1c1c1c" stroke-width="2.5" stroke-linecap="round">
+    <path d="M32 10 L32 41"/>
+    <path d="M25 11 Q31 25 28.5 41"/>
+    <path d="M39 11 Q33 25 35.5 41"/>
+    <path d="M18 15 Q29 28 25 41"/>
+    <path d="M46 15 Q35 28 39 41"/>
   </g>
 </svg>
